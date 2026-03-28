@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "rooms": {
+      "$roomId": {
+        ".read": true,
+        ".write": true,
+        "users": {
+          "$userId": {
+            ".read": true,
+            ".write": true
+          }
+        },
+        "chat": {
+          ".read": true,
+          ".write": true
+        },
+        "signaling": {
+          ".read": true,
+          ".write": true
+        },
+        "commands": {
+          ".read": true,
+          ".write": true
+        }
+      }
+    }
+  }
+}
